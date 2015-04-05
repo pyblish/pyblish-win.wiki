@@ -8,3 +8,7 @@ This should reproduce the error.
 import subprocess
 subprocess.Popen(["python"])
 ```
+
+**Related**
+
+- [StackOverflow Question](http://stackoverflow.com/questions/20330385/cannot-find-the-file-specified-when-using-subprocess-calldir-shell-true-in)
