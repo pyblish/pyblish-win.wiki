@@ -1,1 +1,42 @@
-Welcome to the pyblish-win wiki!
+![image](https://cloud.githubusercontent.com/assets/2152766/6998101/5c13946c-dbcd-11e4-968b-b357b7c60a06.png)
+
+## Documentation
+
+Pyblish is an open source publishing framework for the visual effects and games pipeline.
+
+You are reading the Wiki page for the Windows distribution of Pyblish, here you'll find resources specific to getting up and running with Pyblish on the Windows platform.
+
+See the sidebar for more information.
+
+<br>
+<br>
+<br>
+
+## Resources
+
+For general information, see the [main Pyblish repository][pyblish]. For specific information about any particular portion of Pyblish, see its corresponding repository.
+
+- [Pyblish Event][event]
+- [Pyblish Docks][docks]
+- [Pyblish for Maya][maya]
+- [Pyblish for Nuke][nuke]
+- [Pyblish for Softimage][softimage]
+- [Pyblish for Houdini][Houdini]
+- [Pyblish QML][qml]
+- [Pyblish Napoleon][napoleon]
+- [Pyblish Magenta][magenta]
+- [Pyblish Bumpybox][bumpybox]
+- [Pyblish Caozui][caoz]
+
+[pyblish]: https://github.com/pyblish/pyblish/wiki
+[Event]: https://github.com/pyblish/pyblish-event
+[Docks]: https://github.com/pyblish/pyblish-docks
+[maya]: https://github.com/pyblish/pyblish-maya
+[nuke]: https://github.com/pyblish/pyblish-nuke
+[softimage]: https://github.com/pyblish/pyblish-softimage
+[houdini]: https://github.com/pyblish/pyblish-houdini
+[qml]: https://github.com/pyblish/pyblish-qml
+[Napoleon]: https://github.com/pyblish/pyblish-napoleon
+[Magenta]: https://github.com/pyblish/pyblish-magenta
+[bumpybox]: https://github.com/Bumpybox/pyblish-bumpybox
+[caoz]: https://github.com/pyblish/pyblish-caozui
