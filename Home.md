@@ -16,17 +16,28 @@ See the sidebar for more information.
 
 For general information, see the [main Pyblish repository][pyblish]. For specific information about any particular portion of Pyblish, see its corresponding repository.
 
+**Web Applications**
+
 - [Pyblish Event][event]
 - [Pyblish Docks][docks]
+
+**Integrations**
+
 - [Pyblish for Maya][maya]
 - [Pyblish for Nuke][nuke]
 - [Pyblish for Softimage][softimage]
 - [Pyblish for Houdini][Houdini]
+
+**Graphical Interfaces**
+
 - [Pyblish QML][qml]
+- [Pyblish Caozui][caoz]
+
+**Extensions**
+
 - [Pyblish Napoleon][napoleon]
 - [Pyblish Magenta][magenta]
 - [Pyblish Bumpybox][bumpybox]
-- [Pyblish Caozui][caoz]
 
 [pyblish]: https://github.com/pyblish/pyblish/wiki
 [Event]: https://github.com/pyblish/pyblish-event
