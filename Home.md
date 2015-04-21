@@ -8,10 +8,6 @@ You are reading the Wiki page for the Windows distribution of Pyblish, here you'
 
 See the sidebar for more information.
 
-<br>
-<br>
-<br>
-
 ## Resources
 
 For general information, see the [main Pyblish repository][pyblish]. For specific information about any particular portion of Pyblish, see its corresponding repository.
