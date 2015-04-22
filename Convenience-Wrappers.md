@@ -4,7 +4,7 @@ Simplified deployment with convenience wrappers.
 <br>
 <br>
 
-### Introduction
+# Introduction
 
 The contents of `pyblish-win/python` are wrapper packages for the actual libraries bundled with Pyblish for Windows.
 
