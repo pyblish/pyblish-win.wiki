@@ -4,18 +4,14 @@ This guide will take you through getting started with Pyblish for Windows.
 <br>
 <br>
 
-### Introduction
+### Installation
 
-Pyblish for Windows is a fully self-contained distribution of Pyblish.
-
-**To install**
+Requires [Git][] and 1 GB of free disk space.
 
 ```bash
 $ git clone https://github.com/pyblish/pyblish-win.git
 $ pyblish-win/install --global
 ```
-
-> Requires [Git][] and 1 GB of free disk space.
 
 [Git]: http://git-scm.com/downloads
 
