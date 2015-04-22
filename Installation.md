@@ -13,7 +13,7 @@ $ git clone https://github.com/pyblish/pyblish-win.git
 $ pyblish-win/install --global
 ```
 
-![untitled](https://cloud.githubusercontent.com/assets/2152766/7273643/9c44cfba-e8ed-11e4-958d-0a3cda6d56fa.gif)
+![untitled](https://cloud.githubusercontent.com/assets/2152766/7273674/080ce822-e8ee-11e4-8d61-b7b904d4e89d.gif)
 
 
 [Git]: http://git-scm.com/downloads
