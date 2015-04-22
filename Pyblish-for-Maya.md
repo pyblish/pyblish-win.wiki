@@ -1,5 +1,7 @@
 This page will walk you through integrating Pyblish with Autodesk Maya.
 
+> This is only required if you didn't install globally
+
 <br>
 <br>
 <br>
