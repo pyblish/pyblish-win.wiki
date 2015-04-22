@@ -8,7 +8,7 @@ The installer provides users with a command-line interface for getting set up wi
 <br>
 <br>
 
-# Usage
+## Usage
 
 ```bash
 $ cd pyblish-win
@@ -19,7 +19,7 @@ $ install
 <br>
 <br>
 
-# Flags
+## Flags
 
 > --global
 

@@ -4,7 +4,7 @@ Use `update` to get the latest version of Pyblish.
 <br>
 <br>
 
-# Usage
+## Usage
 
 ```bash
 $ cd pyblish-win

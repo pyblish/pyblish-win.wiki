@@ -5,7 +5,7 @@ This guide will walk you through installing Pyblish without automatically alteri
 <br>
 
 
-# Introduction
+## Introduction
 
 When passing the `--global` flag to `install`, the installer will automatically mend your local environment for it to work with Pyblish. This is great for getting started quickly and for testing things out locally, but Pyblish is ultimately designed to run in a distributed studio environment.
 
@@ -13,16 +13,16 @@ When passing the `--global` flag to `install`, the installer will automatically 
 <br>
 <br>
 
-# Installation
+## Installation
 
 This is how you can install into your current directory, without making any modifications to your environment.
 
 ```bash
 $ git clone https://github.com/pyblish/pyblish-win.git
 $ cd pyblish-win
-# This may take a moment
+## This may take a moment
 $ install
-# Test
+## Test
 $ bin/pyblish-qml
 ```
 
@@ -30,7 +30,7 @@ $ bin/pyblish-qml
 <br>
 <br>
 
-# Environment
+## Environment
 
 Add the following path to your `PYTHONPATH` environment variable.
 
@@ -42,7 +42,7 @@ pyblish-win/python
 <br>
 <br>
 
-# Integrations
+## Integrations
 
 Each integration is included in this distribution, but must be setup individually. See the Integrations page for more information.
 
