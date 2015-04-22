@@ -1,4 +1,4 @@
-This page will walk you through integrating Pyblish with The Foundry Nuke.
+This page will walk you through integrating Pyblish with Autodesk Maya.
 
 <br>
 <br>
@@ -6,12 +6,12 @@ This page will walk you through integrating Pyblish with The Foundry Nuke.
 
 ### Introduction
 
-**Pyblish for Windows** includes **Pyblish for Nuke** which in turn includes options for integration. The repository can be found here.
+**Pyblish for Windows** includes **Pyblish for Maya** which in turn includes options for integration. The repository can be found here.
 
 ```bash
 pyblish-win/lib/pyblish-suite/pyblish-maya
 ```
 
-See the [documentation][nuke] for more information on how to get started. 
+See the [documentation][maya] for more information on how to get started. 
 
-[nuke]: https://github.com/pyblish/pyblish-nuke/wiki
+[maya]: https://github.com/pyblish/pyblish-maya/wiki
