@@ -41,7 +41,7 @@ Launch either of these and look for `Publish` in your file-menu.
 
 If you have any issues, feel free to ask on [Gitter](https://gitter.im/pyblish/pyblish), submit an issue in [the tracker](../issues) or [contact a developer directly](mailto:contact@abstractfactory.io).
 
-For further instructions see [[Manual Installation]] and to get up and running with Pyblish in your studio, head on to [[Studio Installation]].
+For more advanced use, see [[Manual Installation]].
 
 <br>
 <br>
