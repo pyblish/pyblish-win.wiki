@@ -12,8 +12,7 @@ Pyblish for Windows is a fully self-contained distribution of Pyblish.
 
 ```bash
 $ git clone https://github.com/pyblish/pyblish-win.git
-$ cd pyblish-win
-$ install --global
+$ pyblish-win/install --global
 ```
 
 > Requires [Git][] and 1 GB of free disk space.
