@@ -6,7 +6,7 @@ This page will walk you through integrating Pyblish with The Foundry Nuke.
 <br>
 <br>
 
-### Introduction
+# Introduction
 
 **Pyblish for Windows** includes **Pyblish for Nuke** which in turn includes options for integration. The repository can be found here.
 

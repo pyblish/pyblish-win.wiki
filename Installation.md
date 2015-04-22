@@ -4,7 +4,7 @@ This guide will take you through getting started with Pyblish for Windows.
 <br>
 <br>
 
-### Installation
+# Installation
 
 Requires [Git][] and 1 GB of free disk space.
 
@@ -22,7 +22,7 @@ $ pyblish-win/install --global
 <br>
 <br>
 
-### Usage
+# Usage
 
 Once finished, an additional member of your `File` menu has been added in the following integrations.
 
@@ -37,7 +37,7 @@ Launch either of these and look for `Publish` in your file-menu.
 <br>
 <br>
 
-### Summary
+# Summary
 
 If you have any issues, feel free to ask on [Gitter](https://gitter.im/pyblish/pyblish), submit an issue in [the tracker](../issues) or [contact a developer directly](mailto:contact@abstractfactory.io).
 
@@ -47,7 +47,7 @@ For more advanced use, see [[Manual Installation]].
 <br>
 <br>
 
-### References
+# References
 
 - [[Manual Installation]]
 - [[Integrations]]
