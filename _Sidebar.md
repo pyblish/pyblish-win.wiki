@@ -16,3 +16,4 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Advanced**
 
 - [[Manual Installation]]
+- [[Included]]
