@@ -20,7 +20,7 @@ Once clicked, it will display a [Pyblish graphical user interface][qml].
 
 ### Installation
 
-Ensure Pyblish for Windows is on your PYTHONPATH (see [[Manual Install]] for more information) and run this within Maya.
+Ensure Pyblish for Windows is on your PYTHONPATH (see [[Manual Installation]] for more information) and run this within Maya.
 
 ```python
 import pyblish_maya
