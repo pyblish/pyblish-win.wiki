@@ -26,12 +26,12 @@ $ install --global
 
 ### Usage
 
-Once finished, you'll also notice an additional member of your `File` menu in the following integrations.
+Once finished, an additional member of your `File` menu has been added in the following integrations.
 
 - [[Pyblish for Maya]]
 - [[Pyblish for Nuke]]
 
-Launch either of these and look for a `Publish` menu item in your file-menu.
+Launch either of these and look for `Publish` in your file-menu.
 
 - See [[Integrations]]
 
