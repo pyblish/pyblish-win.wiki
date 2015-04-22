@@ -13,7 +13,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Resetting]]
 - [[Testing]]
 
-**Advanced use**
+**Advanced**
 
 - [[Manual Installation]]
-- [[Studio Installation]]
