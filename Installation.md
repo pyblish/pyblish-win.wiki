@@ -24,16 +24,9 @@ $ install --global
 <br>
 <br>
 
-### Test
+### Usage
 
-Once finished, try running the Pyblish graphical user interface.
-
-```bash
-$ cd pyblish-win
-$ bin/pyblish-qml
-```
-
-You will also notice an additional member of your `File` menu in the following integrations.
+Once finished, you'll also notice an additional member of your `File` menu in the following integrations.
 
 - [[Pyblish for Maya]]
 - [[Pyblish for Nuke]]
@@ -59,7 +52,6 @@ For further instructions see [[Manual Installation]] and to get up and running w
 ### References
 
 - [[Manual Installation]]
-- [[Studio Installation]]
 - [[Integrations]]
 - [[Installer]]
 - [[Updating]]
