@@ -47,7 +47,7 @@ pyblish_nuke.show()
 It is recommended that you allow Pyblish to load upon launching Nuke. For this, you have two options.
 
 1. Add `pyblish_nuke.setup()` to your `%HOMEPATH%/.nuke/menu.py`
-2. Add the `pyblish_nuke/nuke_path` directory to your `PYTHONPATH`
+2. Add the `pyblish_nuke/nuke_path` directory to your `NUKE_PATH` environment variable
 
 (2) You can find your `nuke_path` directory here:
 
