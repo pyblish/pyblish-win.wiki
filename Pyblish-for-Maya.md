@@ -29,7 +29,7 @@ pyblish_maya.setup()
 
 A few things will happen.
 
-- Pyblish Endpoint will start in the background, listening for graphical user interfaces
+- Pyblish Endpoint will start in the background, listening for graphical user interfaces.
 - Pyblish QML will preload, awaiting a request to be shown.
 
 You can then show the Pyblish graphical user interface by calling `show()`.
