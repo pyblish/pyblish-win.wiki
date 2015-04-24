@@ -35,6 +35,7 @@ For general information, see the [main Pyblish repository][pyblish]. For specifi
 - [Pyblish for Clarisse][clarisse]
 - [Pyblish for 3ds Max][3dsmax]
 - [Pyblish for Photoshop][photoshop]
+- [Pyblish for Fusion][fusion]
 
 **Graphical Interfaces**
 
@@ -58,6 +59,7 @@ For general information, see the [main Pyblish repository][pyblish]. For specifi
 [clarisse]: https://github.com/pyblish/pyblish-clarisse
 [3dsmax]: https://github.com/pyblish/pyblish-3dsmax
 [photoshop]: https://github.com/pyblish/pyblish-photoshop
+[fusion]: https://github.com/pyblish/pyblish-fusion
 
 [qml]: https://github.com/pyblish/pyblish-qml
 [Napoleon]: https://github.com/pyblish/pyblish-napoleon
