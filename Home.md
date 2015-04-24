@@ -8,6 +8,15 @@ You are reading the Wiki page for the Windows distribution of Pyblish, here you'
 
 See the sidebar for more information.
 
+### Installation
+
+There are a few options available for installing Pyblish.
+
+- [[Using an installer|Installation]] (simplest)
+- [[Via the command-line|Command Line Installation]] (somewhat flexible)
+- [[Manually|Manual Installation]] (most flexible)
+
+The installer is well suited for getting started learning Pyblish, whereas the command-line approach provides additional benefits regarding making updates and source code modifications. If you are looking to install Pyblish into your studio, got for a manual install.
 ### Resources
 
 For general information, see the [main Pyblish repository][pyblish]. For specific information about any particular portion of Pyblish, see its corresponding repository.
