@@ -32,6 +32,9 @@ For general information, see the [main Pyblish repository][pyblish]. For specifi
 - [Pyblish for Nuke][nuke]
 - [Pyblish for Softimage][softimage]
 - [Pyblish for Houdini][Houdini]
+- [Pyblish for Clarisse][clarisse]
+- [Pyblish for 3ds Max][3dsmax]
+- [Pyblish for Photoshop][photoshop]
 
 **Graphical Interfaces**
 
@@ -47,10 +50,15 @@ For general information, see the [main Pyblish repository][pyblish]. For specifi
 [pyblish]: https://github.com/pyblish/pyblish/wiki
 [Event]: https://github.com/pyblish/pyblish-event
 [Docks]: https://github.com/pyblish/pyblish-docks
+
 [maya]: https://github.com/pyblish/pyblish-maya
 [nuke]: https://github.com/pyblish/pyblish-nuke
 [softimage]: https://github.com/pyblish/pyblish-softimage
 [houdini]: https://github.com/pyblish/pyblish-houdini
+[clarisse]: https://github.com/pyblish/pyblish-clarisse
+[3dsmax]: https://github.com/pyblish/pyblish-3dsmax
+[photoshop]: https://github.com/pyblish/pyblish-photoshop
+
 [qml]: https://github.com/pyblish/pyblish-qml
 [Napoleon]: https://github.com/pyblish/pyblish-napoleon
 [Magenta]: https://github.com/pyblish/pyblish-magenta
