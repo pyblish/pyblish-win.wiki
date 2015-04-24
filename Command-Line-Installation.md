@@ -8,6 +8,8 @@ This guide will take you through getting started with Pyblish for Windows via th
 
 The benefit of this approach over using [an installer][release] is the live link between your installation and the Pyblish for Windows GitHub repository. This means you can update and make modifications to the source code for Pyblish, without the need to re-install.
 
+If you are looking to install Pyblish in a distributed environment - such as production studio - see [[Manual Installation]].
+
 ```bash
 $ git clone https://github.com/pyblish/pyblish-win.git
 $ pyblish-win/install --global
