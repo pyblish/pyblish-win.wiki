@@ -8,7 +8,7 @@ This guide will take you through getting started with Pyblish for Windows.
 
 Download an installer from [here][Releases] and run it.
 
-It will offer you a choice of which integrations to install, see [[Integrations]] for more information.
+![](https://cloud.githubusercontent.com/assets/2152766/7316775/c7385176-ea71-11e4-9835-d71dc5cacaa7.gif)
 
 [Releases]: ../releases/latest
 
