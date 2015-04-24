@@ -2,7 +2,7 @@ The installer provides users with a command-line interface for getting set up wi
 
 **See also**
 
-- [[Studio Install]]
+- [[Manual Installation]]
 
 <br>
 <br>
