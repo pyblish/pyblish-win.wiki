@@ -10,7 +10,7 @@ Download an installer from [here][Releases] and run it.
 
 It will offer you a choice of which integrations to install, see [[Integrations]] for more information.
 
-[Releases]: ../../releases
+[Releases]: ../releases/latest
 
 <br>
 <br>
