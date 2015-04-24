@@ -8,12 +8,12 @@ This guide will take you through getting started with Pyblish for Windows via th
 
 The benefit of this approach over using [an installer][release] is the live link between your installation and the Pyblish for Windows GitHub repository. This means you can update and make modifications to the source code for Pyblish, without the need to re-install.
 
-> Requires [Git][] and 1 GB of free disk space.
-
 ```bash
 $ git clone https://github.com/pyblish/pyblish-win.git
 $ pyblish-win/install --global
 ```
+
+> Requires [Git][] and 1 GB of free disk space.
 
 ![untitled](https://cloud.githubusercontent.com/assets/2152766/7273674/080ce822-e8ee-11e4-8d61-b7b904d4e89d.gif)
 
