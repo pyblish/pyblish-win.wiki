@@ -16,28 +16,37 @@ There are a few options available for installing Pyblish.
 - [[Via the command-line|Command Line Installation]] (flexible)
 - [[Manually|Manual Installation]] (flexiblest)
 
-The installer is well suited for getting started learning Pyblish, whereas the command-line approach provides additional benefits regarding making updates and source code modifications. If you are looking to install Pyblish into your studio, go for a manual install.
+The installer is well suited for getting started learning Pyblish, whereas the command-line approach provides additional benefits in regards to making updates and source code modifications. If you are looking to install Pyblish into your studio, go for a manual install.
 ### Resources
 
 For general information, see the [main Pyblish repository][pyblish]. For specific information about any particular portion of Pyblish, see its corresponding repository.
 
-**Web Applications**
+**Web applications**
 
 - [Pyblish Event][event]
 - [Pyblish Docks][docks]
 
-**Integrations**
+**Content creation integrations**
 
 - [Pyblish for Maya][maya]
 - [Pyblish for Nuke][nuke]
-- [Pyblish for Softimage][softimage]
-- [Pyblish for Houdini][Houdini]
-- [Pyblish for Clarisse][clarisse]
-- [Pyblish for 3ds Max][3dsmax]
-- [Pyblish for Photoshop][photoshop]
-- [Pyblish for Fusion][fusion]
+- Pyblish for Softimage
+- Pyblish for Houdini
+- Pyblish for Clarisse
+- Pyblish for 3ds Max
+- Pyblish for Photoshop
+- Pyblish for Fusion
 
-**Graphical Interfaces**
+**Management integrations**
+
+- Pyblish for Asana
+- Pyblish for Shotgun
+- Pyblish for FTrack
+- Pyblish for 5th Kind
+- Pyblish for Open Metadata
+- Pyblish for Trello
+
+**Graphical interfaces**
 
 - [Pyblish QML][qml]
 - [Pyblish Caozui][caoz]
@@ -61,8 +70,16 @@ For general information, see the [main Pyblish repository][pyblish]. For specifi
 [photoshop]: https://github.com/pyblish/pyblish-photoshop
 [fusion]: https://github.com/pyblish/pyblish-fusion
 
+[asana]: https://github.com/pyblish/pyblish-asana
+[shotgun]: https://github.com/pyblish/pyblish-shotgun
+[ftrack]: https://github.com/pyblish/pyblish-ftrack
+[5thkind]: https://github.com/pyblish/pyblish-5thkind
+[openmetadata]: https://github.com/pyblish/pyblish-openmetadata
+[trello]: https://github.com/pyblish/pyblish-trello
+
 [qml]: https://github.com/pyblish/pyblish-qml
+[caoz]: https://github.com/pyblish/pyblish-caozui
+
 [Napoleon]: https://github.com/pyblish/pyblish-napoleon
 [Magenta]: https://github.com/pyblish/pyblish-magenta
 [bumpybox]: https://github.com/Bumpybox/pyblish-bumpybox
-[caoz]: https://github.com/pyblish/pyblish-caozui
