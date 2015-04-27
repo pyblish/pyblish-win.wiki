@@ -14,7 +14,7 @@ If you *can* import Pyblish, you can try enabling the Pyblish QML console which 
 
 **Enabling the Pyblish QML console**
 
-- `PYBLISH_QML_CONSOLE=1` to your environment before launching your host.
+- Add `PYBLISH_QML_CONSOLE=1` to your environment before launching your host.
 
 If this still doesn't provide you with any useful information, we can test whether the supplied PyQt5 distribution is intact.
 
