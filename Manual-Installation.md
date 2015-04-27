@@ -44,7 +44,20 @@ pyblish-win/python
 
 ## Integrations
 
-Each integration is included in this distribution, but must be setup individually. See the Integrations page for more information.
+Each integration is included in this distribution, but must be setup individually. From the following table, add each `Path` to the corresponding environment variable. Each path is prefixed with `pyblish-win/python/integrations`.
+
+| Integration | Path    | Environment Variable
+|-------------|---------|---------------------
+| **Maya**    | `/maya` | `PYTHONPATH`
+| **Nuke**    | `/nuke` | `NUKE_PATH`
+
+For example, to install Pyblish into Autodesk Maya, you can.
+
+```bash
+$ set PYTHONPATH=c:\path\to\pyblish-win\python\integrations\maya
+```
+
+See the Integrations page for more information.
 
 - [[Integrations]]
 
