@@ -18,4 +18,5 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [[Command Line Installation]]
 - [[Manual Installation]]
+- [[Convenience Wrappers]]
 - [[Included]]
