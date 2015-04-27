@@ -6,7 +6,7 @@ Learn about how to integrate Pyblish into your software.
 
 ## Introduction
 
-Pyblish aims to integrate with any software with support for Python.
+Pyblish integrates with any software with support for Python.
 
 > Pro-tip: integrations can be automatically installed using [the installer](../releases/latest)
 
