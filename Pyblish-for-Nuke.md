@@ -1,6 +1,6 @@
 This page will walk you through integrating Pyblish with The Foundry Nuke.
 
-> This is only required if you didn't install globally
+> This is and advanced option and is not required if using [the graphical installer][inst1], or when passing the `--global` flag to the [[command-line installer|Installer]].
 
 <br>
 <br>
