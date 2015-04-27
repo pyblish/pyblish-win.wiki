@@ -6,11 +6,11 @@ Learn about how to integrate Pyblish into your software.
 
 ## Introduction
 
-Pyblish integrates with any software with support for Python.
+Pyblish integrates with any software with support for Python, there are also a few pre-packaged distributions to help you get started.
 
 > Pro-tip: integrations can be automatically installed using [the installer](../releases/latest)
 
-To get started with integrating Python into your software, choose from the list of currently supported software below.
+Follow the link of your choice from the list of currently supported software below.
 
 - [[Pyblish for Maya]]
 - [[Pyblish for Nuke]]
