@@ -23,7 +23,7 @@ $ install
 
 > --global
 
-Tells the installer to permanently append relevant libraries to your local `PYTHONPATH` environment variable. If you choose to not pass this flag, the libraries will instead be added to your currently running terminal.
+permanently append relevant libraries to your local `PYTHONPATH` environment variable. If you choose to not pass this flag, the libraries will instead be added to your currently running terminal.
 
 ```bash
 $ cd pyblish-win
