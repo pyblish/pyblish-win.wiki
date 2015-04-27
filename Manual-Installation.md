@@ -31,9 +31,10 @@ $ pyblish-win\bin\pyblish-qml
 
 ## Environment
 
-Add the following path to your `PYTHONPATH` environment variable.
+The Python packages shipped with Pyblish for Windows are all located within a single directory. You will need to expose these packages to Python. For example, you can add the directory to your `PYTHONPATH` environment variable, or append it to your `sys.path` at run-time.
 
 ```bash
+# The Python packages directory
 pyblish-win/python
 ```
 
@@ -43,7 +44,11 @@ pyblish-win/python
 
 ## Integrations
 
-Each integration is included in this distribution, but must be setup individually. From the following table, add each **Path** to the corresponding **Environment Variable**. Each path is prefixed with `pyblish-win/python/integrations`.
+Each integration is included in this distribution, but must be set-up individually.
+
+If you have control over how applications are started, you can add the following environment variables to integrate Pyblish from the outside. Add each **Path** to the corresponding **Environment Variable** *before* launching the application.
+
+Each path is prefixed with `pyblish-win/python/integrations`.
 
 | Integration | Path    | Environment Variable
 |-------------|---------|---------------------
@@ -56,9 +61,7 @@ For example, to install Pyblish into Autodesk Maya, you can.
 $ set PYTHONPATH=c:\path\to\pyblish-win\python\integrations\maya
 ```
 
-See the Integrations page for more information.
-
-- [[Integrations]]
+If you would rather integrate from within an application, see [[Integrations]] for advanced options.
 
 <br>
 <br>
