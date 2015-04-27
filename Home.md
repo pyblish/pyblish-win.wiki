@@ -17,6 +17,7 @@ There are a few options available for installing Pyblish.
 - [[Manually|Manual Installation]] (flexiblest)
 
 The installer is well suited for getting started learning Pyblish, whereas the command-line approach provides additional benefits in regards to making updates and source code modifications. If you are looking to install Pyblish into your studio, go for a manual install.
+
 ### Resources
 
 For general information, see the [main Pyblish repository][pyblish]. For specific information about any particular portion of Pyblish, see its corresponding repository.
