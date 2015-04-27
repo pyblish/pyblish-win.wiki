@@ -43,7 +43,7 @@ pyblish-win/python
 
 ## Integrations
 
-Each integration is included in this distribution, but must be setup individually. From the following table, add each `Path` to the corresponding environment variable. Each path is prefixed with `pyblish-win/python/integrations`.
+Each integration is included in this distribution, but must be setup individually. From the following table, add each **Path** to the corresponding **Environment Variable**. Each path is prefixed with `pyblish-win/python/integrations`.
 
 | Integration | Path    | Environment Variable
 |-------------|---------|---------------------
