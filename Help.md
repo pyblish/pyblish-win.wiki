@@ -1,4 +1,4 @@
-> When I press `Publish`, nothing happens!
+### When I press `Publish`, nothing happens!
 
 First make sure you can import pyblish within your host.
 
