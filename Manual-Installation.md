@@ -20,9 +20,9 @@ This is how you can install into your current directory, without making any modi
 ```bash
 $ git clone https://github.com/pyblish/pyblish-win.git
 $ cd pyblish-win
-## This may take a moment
+# This may take a moment
 $ install
-## Test
+# Test
 $ bin/pyblish-qml
 ```
 
