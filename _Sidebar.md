@@ -7,7 +7,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Integrations]]
 - [[Help]]
 
-**Tools**
+**Command-line tools**
 
 - [[Installer]]
 - [[Updating]]
