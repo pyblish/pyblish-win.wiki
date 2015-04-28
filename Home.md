@@ -4,7 +4,7 @@
 
 Pyblish is an open source publishing framework for the visual effects and games pipeline.
 
-You are reading the Wiki page for the Windows distribution of Pyblish, here you'll find resources specific to getting up and running with Pyblish on the Windows platform.
+You are reading the Wiki for the Windows distribution of Pyblish, here you'll find resources specific to getting up and running with Pyblish on the Windows platform.
 
 See the sidebar for more information.
 
