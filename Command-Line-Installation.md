@@ -12,7 +12,7 @@ If you are looking to install Pyblish in a distributed environment - such as pro
 
 ```bash
 $ git clone https://github.com/pyblish/pyblish-win.git
-$ pyblish-win/install --global
+$ pyblish-win\install --global
 ```
 
 > Requires [Git][] and 1 GB of free disk space.
