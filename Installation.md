@@ -18,6 +18,6 @@ Download an installer from [here][Releases] and run it.
 
 ## Summary
 
-If you have any issues, feel free to ask on [Gitter](https://gitter.im/pyblish/pyblish), submit an issue in [the tracker](../issues) or [contact a developer directly](mailto:contact@abstractfactory.io).
+If you have any issues, feel free to ask in [the forums](http://forums.pyblish.com/), on [Gitter](https://gitter.im/pyblish/pyblish), submit an issue in [the tracker](../issues) or [contact a developer directly](mailto:contact@abstractfactory.io).
 
 For more advanced use, see [[Command Line Installation]] and [[Manual Installation]].
