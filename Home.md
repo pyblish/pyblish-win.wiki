@@ -42,7 +42,8 @@ For general information, see the [main Pyblish repository][pyblish]. For specifi
 
 - Pyblish for Asana
 - Pyblish for Shotgun
-- Pyblish for FTrack
+- [Pyblish for Deadline][deadline]
+- [Pyblish for FTrack][ftrack]
 - Pyblish for 5th Kind
 - Pyblish for Open Metadata
 - Pyblish for Trello
@@ -74,6 +75,7 @@ For general information, see the [main Pyblish repository][pyblish]. For specifi
 [asana]: https://github.com/pyblish/pyblish-asana
 [shotgun]: https://github.com/pyblish/pyblish-shotgun
 [ftrack]: https://github.com/pyblish/pyblish-ftrack
+[deadline]: https://github.com/pyblish/pyblish-deadline
 [5thkind]: https://github.com/pyblish/pyblish-5thkind
 [openmetadata]: https://github.com/pyblish/pyblish-openmetadata
 [trello]: https://github.com/pyblish/pyblish-trello
