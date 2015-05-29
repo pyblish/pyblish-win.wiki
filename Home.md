@@ -12,7 +12,7 @@ See the sidebar for more information.
 
 There are a few options available for installing Pyblish.
 
-- [[Grab the installer|Installation]]
+- [[Grab the installer|Installation]] (simplest)
 - [[Via the command-line|Command Line Installation]] (flexible)
 - [[Manually|Manual Installation]] (flexiblest)
 
