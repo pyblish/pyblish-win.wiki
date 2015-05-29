@@ -20,7 +20,10 @@ The installer is well suited for getting started learning Pyblish, whereas the c
 
 ### Resources
 
-For general information, see the [main Pyblish repository][pyblish]. For specific information about any particular portion of Pyblish, see its corresponding repository.
+For general information, see the [main Pyblish repository][pyblish]. For specific information about any particular portion of Pyblish, see its corresponding repository. You are also welcome to join the fast-growing community in our forums and chat rooms!
+
+- [Forums](http://forums.pyblish.com/)
+- [Chat](https://gitter.im/pyblish/pyblish)
 
 **Web applications**
 
