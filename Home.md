@@ -32,7 +32,7 @@ For general information, see the [main Pyblish repository][pyblish]. For specifi
 - [Pyblish for Maya][maya]
 - [Pyblish for Nuke][nuke]
 - Pyblish for Softimage
-- Pyblish for Houdini
+- [Pyblish for Houdini][houdini]
 - Pyblish for Clarisse
 - Pyblish for 3ds Max
 - Pyblish for Photoshop
