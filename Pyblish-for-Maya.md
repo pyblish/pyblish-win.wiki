@@ -9,7 +9,7 @@ This page will walk you through integrating Pyblish with Autodesk Maya.
 **Pyblish for Windows** includes **Pyblish for Maya** which in turn includes options for integration. The repository can be found here.
 
 ```bash
-pyblish-win/lib/pyblish-suite/pyblish-maya
+pyblish-win/lib/pyblish-x/pyblish-maya
 ```
 
 See the [documentation][maya] for more information on how to get started. 
