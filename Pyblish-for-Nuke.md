@@ -9,7 +9,7 @@ This page will walk you through integrating Pyblish with The Foundry Nuke.
 **Pyblish for Windows** includes **Pyblish for Nuke** which in turn includes options for integration. The repository can be found here.
 
 ```bash
-pyblish-win/lib/pyblish-suite/pyblish-maya
+pyblish-win/lib/pyblish-x/pyblish-maya
 ```
 
 See the [documentation][nuke] for more information on how to get started. 
