@@ -18,12 +18,12 @@ Follow the link of your choice from the list of currently supported software bel
 
 - [[Pyblish for Maya]]
 - [[Pyblish for Nuke]]
+- [[Pyblish for Houdini]]
 
 The following list of software are awaiting implementations.
 
 - [Pyblish for Modo][modo]
 - [Pyblish for Softimage][softimage]
-- [Pyblish for Houdini][houdini]
 - [Pyblish for Clarisse][clarisse]
 - [Pyblish for 3ds Max][3ds]
 - [Pyblish for Photoshop][photoshop]
