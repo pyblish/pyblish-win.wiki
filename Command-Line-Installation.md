@@ -32,6 +32,7 @@ Once finished, an additional member of your `File` menu has been added in the fo
 
 - [[Pyblish for Maya]]
 - [[Pyblish for Nuke]]
+- [[Pyblish for Houdini]]
 
 Launch either of these and look for `Publish` in your file-menu.
 
