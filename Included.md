@@ -7,6 +7,6 @@ This page summarises the included libraries of Pyblish for Windows.
 # Libraries
 
 - Qt 5.4
-- PyQt
+- PyQt5
 - Python 2.7.9
 - Microsoft C++ 2013 Re-distributable
