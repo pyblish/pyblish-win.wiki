@@ -20,6 +20,6 @@ If you experience any trouble with these wrappers, [let us know](https://gitter.
 
 > from ... import ...
 
-Using the `from` keyword with packages within Pyblish for Windows may cause undefined behaviour, specifically when importing the `util` module from `pyblish.
+Using the `from` keyword with packages within Pyblish for Windows may cause undefined behaviour, specifically when importing the `util` module from `pyblish`.
 
 See [#2](https://github.com/pyblish/pyblish-win/issues/2) for details.
