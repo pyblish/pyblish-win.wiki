@@ -18,7 +18,7 @@ $ cd pyblish-win
 $ install
 ```
 
-![untitled](https://cloud.githubusercontent.com/assets/2152766/8878652/99437f54-322c-11e5-8116-3492d5594752.gif)
+![untitled](https://cloud.githubusercontent.com/assets/2152766/8879077/48f17b52-322f-11e5-95f3-05e21a09becd.gif)
 
 **More options**
 
