@@ -51,10 +51,11 @@ If you have control over how applications are started, you can add the following
 
 Each path is prefixed with `pyblish-win/lib/pyblish-x/integrations`.
 
-| Integration | Path    | Environment Variable
-|-------------|---------|---------------------
-| **Maya**    | `/maya` | `PYTHONPATH`
-| **Nuke**    | `/nuke` | `NUKE_PATH`
+| Integration | Path       | Environment Variable
+|-------------|------------|---------------------
+| **Maya**    | `/maya`    | `PYTHONPATH`
+| **Nuke**    | `/nuke`    | `NUKE_PATH`
+| **Houdini** | `/houdini` | `HOUDINI_PATH`
 
 For example, to install Pyblish into Autodesk Maya, you can.
 
