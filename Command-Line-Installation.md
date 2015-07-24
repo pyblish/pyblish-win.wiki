@@ -10,14 +10,21 @@ The benefit of this approach over using [an installer][release] is the live link
 
 If you are looking to install Pyblish in a distributed environment - such as production studio - see [[Manual Installation]].
 
-```bash
-$ git clone https://github.com/pyblish/pyblish-win.git
-$ pyblish-win\install --global
-```
-
 > Requires [Git][] and 1 GB of free disk space.
 
-![untitled](https://cloud.githubusercontent.com/assets/2152766/7273674/080ce822-e8ee-11e4-8d61-b7b904d4e89d.gif)
+```bash
+$ git clone https://github.com/pyblish/pyblish-win.git
+$ cd pyblish-win
+$ install
+```
+
+![untitled](https://cloud.githubusercontent.com/assets/2152766/8878652/99437f54-322c-11e5-8116-3492d5594752.gif)
+
+**More options**
+
+Pass `--help` for more options.
+
+![image](https://cloud.githubusercontent.com/assets/2152766/8878674/bc7f1276-322c-11e5-8273-0b544f9afec2.png)
 
 [release]: ../../releases
 [Git]: http://git-scm.com/downloads
@@ -44,7 +51,7 @@ Launch either of these and look for `Publish` in your file-menu.
 
 ## Summary
 
-If you have any issues, feel free to ask on [Gitter](https://gitter.im/pyblish/pyblish), submit an issue in [the tracker](../issues) or [contact a developer directly](mailto:contact@abstractfactory.io).
+If you have any issues, feel free to ask on [the forums](http://forums.pyblish.com).
 
 For more advanced use, see [[Manual Installation]].
 
