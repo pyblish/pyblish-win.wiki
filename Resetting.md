@@ -15,6 +15,6 @@ It can sometimes be useful to make changes to the Pyblish source code, either fo
 ## Usage
 
 ```bash
-$ cd pyblish-win/bin
+$ cd pyblish-win
 $ reset
 ```
