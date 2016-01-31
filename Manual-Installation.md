@@ -49,7 +49,7 @@ Each integration is included in this distribution, but must be set-up individual
 
 If you have control over how applications are started, you can add the following environment variables to integrate Pyblish from the outside. Add each **Path** to the corresponding **Environment Variable** *before* launching the application.
 
-Each path is prefixed with `pyblish-win/lib/pyblish-x/integrations`.
+Each path is prefixed with `pyblish-win/lib/pyblish/integrations`.
 
 | Integration | Path       | Environment Variable
 |-------------|------------|---------------------
@@ -60,7 +60,7 @@ Each path is prefixed with `pyblish-win/lib/pyblish-x/integrations`.
 For example, to install Pyblish into Autodesk Maya, you can.
 
 ```bash
-$ set PYTHONPATH=c:/path/to/pyblish-win/lib/pyblish-x/integrations/maya
+$ set PYTHONPATH=c:/path/to/pyblish-win/lib/pyblish/integrations/maya
 ```
 
 If you would rather integrate from within an application, see [[Integrations]] for advanced options.
