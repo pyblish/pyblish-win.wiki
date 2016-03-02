@@ -22,6 +22,10 @@ $ python -m pyblish_qml --debug
 
 This should launch Pyblish QML in debug mode. You can close the window and we will have a look at installing it into your environment.
 
+<br>
+<br>
+<br>
+
 ## Integrations
 
 Each integration is included in this distribution, but must be set-up individually.
